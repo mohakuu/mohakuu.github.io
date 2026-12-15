@@ -1,37 +1,24 @@
-## Welcome to GitHub Pages
+---
+title: mohakuu
+---
 
-You can use the [editor on GitHub](https://github.com/Tomo-Horiuchi/Tomo-Horiuchi.github.io/edit/master/README.md) to maintain and preview the content for your website in Markdown files.
+## こんにちは、mohakuu です
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+このサイトは mohakuu の個人ページです。
 
-### Markdown
+### About
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+- 名前: mohakuu
+- 興味のあること: （ここに興味・得意分野を書きます）
 
-```markdown
-Syntax highlighted code block
+### Projects
 
-# Header 1
-## Header 2
-### Header 3
+- （ここに作ったもの・取り組んでいるものを書きます）
 
-- Bulleted
-- List
+### Links
 
-1. Numbered
-2. List
+- GitHub: [@mohakuu](https://github.com/mohakuu)
 
-**Bold** and _Italic_ and `Code` text
+---
 
-[Link](url) and ![Image](src)
-```
-
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/Tomo-Horiuchi/Tomo-Horiuchi.github.io/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check o
+最終更新: 2026年12月
