@@ -1,8 +1,8 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import type { ReactNode } from "react";
 
+import type { ReactNode } from "react";
 import EmptyState from "@/components/common/EmptyState";
 import HeroSection from "@/components/common/HeroSection";
 import PageSection from "@/components/common/PageSection";
