@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { getAllPosts, getAllTags } from "@/features/blog/api/get-posts";
 import { getAllWorks } from "@/features/works/api/get-works";
 
+export const dynamic = "force-static";
+
 const BASE_URL = process.env.BASE_URL || "http://localhost:3000";
 
 export default function sitemap(): MetadataRoute.Sitemap {

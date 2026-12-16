@@ -13,9 +13,12 @@ export const dynamicParams = false;
 export function generateStaticParams() {
   const { totalPages } = paginate(getAllPosts(), 1);
   // 1 ページ目は /blog なので 2 ページ目から
-  return Array.from({ length: totalPages - 1 }, (_, i) => ({
+  const params = Array.from({ length: totalPages - 1 }, (_, i) => ({
     current: String(i + 2),
   }));
+  // NOTE: output: "export" は空配列だとビルドエラーになるため、記事が 1 ページに収まるときは
+  // ダミーを 1 つ返す（ページ本体で notFound() になる）。
+  return params.length > 0 ? params : [{ current: "_" }];
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {

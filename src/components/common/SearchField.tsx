@@ -5,7 +5,12 @@ type Props = {
 /** ブログ検索フォーム（JavaScript なしで動く通常のフォーム） */
 export default function SearchField({ defaultValue = "" }: Props) {
   return (
-    <form action="/blog/search" method="get" role="search" className="relative">
+    <form
+      action="/blog/search/"
+      method="get"
+      role="search"
+      className="relative"
+    >
       <svg
         aria-hidden="true"
         className="pointer-events-none absolute top-1/2 left-4 h-4 w-4 -translate-y-1/2 text-zinc-400"

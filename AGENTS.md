@@ -40,7 +40,7 @@ FujiDlab の Git 運用規約・コミット規約・アノテーションコメ
 
 - 文章やデータをコンポーネントに直書きしない。`content/` の Markdown か `src/libs/site.ts` に置く
 - frontmatter の項目を増やしたら、`src/features/*/types.ts`・該当の `_template.md`・`docs/content-guide.md` を合わせて更新する
-- ページは静的生成を基本とする（動的ルートには `generateStaticParams` と `dynamicParams = false`）。リクエスト時に `content/` を読むルートを足すときは `next.config.ts` の `outputFileTracingIncludes` に追加する
+- GitHub Pages に静的書き出し（`output: "export"`）するため、すべてのページを静的生成する（動的ルートには `generateStaticParams` と `dynamicParams = false`）。`searchParams`・`headers()`・Route Handler の動的処理など、リクエスト時の処理は使わない
 - スタイルは Tailwind のクラスで書く。Markdown 本文の見た目は `src/app/globals.css` の `.markdown` にまとめる
 - ライト / ダーク両方とスマホ幅で表示を確認する
 - `_` で始まる Markdown はテンプレートで、サイトには表示されない。消さない
@@ -50,7 +50,7 @@ FujiDlab の Git 運用規約・コミット規約・アノテーションコメ
 
 GitHub Flow を基本とし、短命ブランチ・高頻度統合を心がける。
 
-- `main` は常にリリース可能な状態に保つ。`main` から作業ブランチを切り、PR 経由で統合する
+- `master` は常にリリース可能な状態に保つ（push すると GitHub Pages に公開される）。`master` から作業ブランチを切り、PR 経由で統合する
 - ブランチ名は `<type>/<kebab-case>`（例: `feat/blog-rss`、`fix/tag-encoding`、`docs/content-guide`）。ツールが自動生成する名前はその仕様に従う
 - 1 PR = 1 目的。無関係な変更を混ぜない
 - マージは Squash Merge。PR タイトルが最終コミットの件名になる

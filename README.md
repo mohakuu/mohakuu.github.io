@@ -28,7 +28,7 @@ pnpm dev
 | --- | --- |
 | `pnpm dev` | 開発サーバーを起動（下書き記事も表示） |
 | `pnpm build` | 本番ビルド |
-| `pnpm start` | 本番サーバーを起動（`pnpm build` の後） |
+| `pnpm start` | 使用しない（静的書き出しのため。確認は `out/` を静的サーバーで配信） |
 | `pnpm lint` | Biome でチェック |
 | `pnpm format` | Biome で整形 |
 
@@ -94,4 +94,8 @@ src/
 
 ## デプロイ
 
-Vercel などにそのままデプロイできます。ブログ・実績・固定ページはビルド時に静的生成されます（検索ページのみリクエスト時に生成）。
+GitHub Pages（https://mohakuu.github.io/ ）で公開しています。`master` に push すると、GitHub Actions（`.github/workflows/deploy.yml`）が `pnpm build` で静的 HTML を `out/` に書き出し、そのまま公開します。
+
+- `next.config.ts` で `output: "export"` を指定しているため、すべてのページがビルド時に静的生成されます。
+- ブログ検索（`/blog/search/?q=...`）はブラウザ側で絞り込みます。
+- 初回だけ、リポジトリの Settings → Pages → Build and deployment の Source を「GitHub Actions」にしてください。

@@ -47,23 +47,6 @@ export function getAdjacentPosts(slug: string) {
   };
 }
 
-/** タイトル・説明・タグ・本文を対象にキーワード検索（スペース区切りで AND） */
-export function searchPosts(q: string): Post[] {
-  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-  if (words.length === 0) return [];
-  return getAllPosts().filter((post) => {
-    const haystack = [
-      post.title,
-      post.description,
-      post.tags.join(" "),
-      post.body,
-    ]
-      .join("\n")
-      .toLowerCase();
-    return words.every((w) => haystack.includes(w));
-  });
-}
-
 /** タグごとの記事数（多い順） */
 export function getAllTags(): { tag: string; count: number }[] {
   const counts = new Map<string, number>();
